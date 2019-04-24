@@ -1,4 +1,4 @@
-#Installation Details
+**Installation Details**
 
 1. Clone the [Server Repository](https://github.com/shlok57/Webdev-Proj-Server) and [Client Repository](https://github.com/shlok57/Webdev-Proj-Client).
 
